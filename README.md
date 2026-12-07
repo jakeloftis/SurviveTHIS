@@ -1,2 +1,0 @@
-# SurviveTHIS
-Survive THIS game
